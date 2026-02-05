@@ -6,9 +6,12 @@
     <title>Fast Food</title>
     <link rel="stylesheet" href="./style.css" />
     <link rel="shortcut icon" href="./img/icons/logo.png" type="image/x-icon" />
+
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
   </head>
   <body>
-    <header class="header">
+    <header class="header" data-aos="fade-down" data-aos-duration="700">
       <div class="container">
         <img src="./img/icons/logo.png" alt="Логотип" class="header__logo" />
 
@@ -28,9 +31,9 @@
 
     <main class="main">
       <!-- приветственная секция -->
-      <section class="welcome">
+      <section class="welcome" data-aos="fade-up" data-aos-duration="900">
         <div class="container">
-          <div class="welcome__text">
+          <div class="welcome__text" data-aos="fade-right" data-aos-delay="150">
             <h4 class="welcome__subtitle">FAST FOOD BURGERS</h4>
             <h1 class="welcome__title">
               The fastest food, for instant hunger.
@@ -46,9 +49,9 @@
       </section>
 
       <!-- food list секция -->
-      <section class="food-list">
+      <section class="food-list" data-aos="fade-up">
         <div class="container">
-          <div class="food-list__card">
+          <div class="food-list__card" data-aos="zoom-in" data-aos-delay="0">
             <img src="./img/Rectangle 32.jpg" alt="" class="food-list__img" />
             <div class="food-list__text-wrapper">
               <h4 class="food-list__title">Chicken Paella</h4>
@@ -57,7 +60,8 @@
               </p>
             </div>
           </div>
-          <div class="food-list__card">
+
+          <div class="food-list__card" data-aos="zoom-in" data-aos-delay="100">
             <img src="./img/foog-list-2.jpg" alt="" class="food-list__img" />
             <div class="food-list__text-wrapper">
               <h4 class="food-list__title">Taco Del Mar</h4>
@@ -66,7 +70,8 @@
               </p>
             </div>
           </div>
-          <div class="food-list__card">
+
+          <div class="food-list__card" data-aos="zoom-in" data-aos-delay="200">
             <img src="./img/foog-list-3.jpg" alt="" class="food-list__img" />
             <div class="food-list__text-wrapper">
               <h4 class="food-list__title">Bon Au Pain</h4>
@@ -75,7 +80,8 @@
               </p>
             </div>
           </div>
-          <div class="food-list__card">
+
+          <div class="food-list__card" data-aos="zoom-in" data-aos-delay="300">
             <img src="./img/foog-list-4.jpg" alt="" class="food-list__img" />
             <div class="food-list__text-wrapper">
               <h4 class="food-list__title">Pizza Hut.</h4>
@@ -88,11 +94,17 @@
       </section>
 
       <!-- order секция -->
-      <section class="order">
+      <section class="order" data-aos="fade-up">
         <div class="container">
-          <img src="./img/burger.png" alt="" class="order__img" />
+          <img
+            src="./img/burger.png"
+            alt=""
+            class="order__img"
+            data-aos="fade-right"
+            data-aos-delay="100"
+          />
 
-          <div class="order__text">
+          <div class="order__text" data-aos="fade-left" data-aos-delay="200">
             <h3 class="order__title">Burger King</h3>
             <p class="order__desc">
               Together with McDonald’s, Burger King has grown to become
@@ -105,10 +117,10 @@
         </div>
       </section>
 
-      <!-- poduct секция -->
-      <section class="product">
+      <!-- product секция -->
+      <section class="product" data-aos="fade-up">
         <div class="container">
-          <div class="product__card card-queen">
+          <div class="product__card card-queen" data-aos="flip-up" data-aos-delay="0">
             <h4 class="product__title">Dairy Queen</h4>
             <p class="product__desc">
               Dairy Queen is one of the biggest fast-food.
@@ -117,21 +129,24 @@
             <span class="product__price product__price--old">$6</span>
             <a href="#!" class="btn btn--small">Order now</a>
           </div>
-          <div class="product__card card-hut">
+
+          <div class="product__card card-hut" data-aos="flip-up" data-aos-delay="100">
             <h4 class="product__title">Pizza Hut</h4>
             <p class="product__desc">Although the Pizza Hut Menu Prices.</p>
             <span class="product__price">$3</span>
             <span class="product__price product__price--old">$7</span>
             <a href="#!" class="btn btn--small">Order now</a>
           </div>
-          <div class="product__card card-king">
+
+          <div class="product__card card-king" data-aos="flip-up" data-aos-delay="200">
             <h4 class="product__title">Burger King</h4>
             <p class="product__desc">Together with McDonald’s, Burger King.</p>
             <span class="product__price">$5</span>
             <span class="product__price product__price--old">$6</span>
             <a href="#!" class="btn btn--small">Order now</a>
           </div>
-          <div class="product__card card-papa">
+
+          <div class="product__card card-papa" data-aos="flip-up" data-aos-delay="300">
             <h4 class="product__title">Papa John’s</h4>
             <p class="product__desc">
               Papa John’s is one of the most popular fast-food.
@@ -143,11 +158,17 @@
         </div>
       </section>
 
-      <div class="feedback">
+      <div class="feedback" data-aos="fade-up">
         <div class="container">
-          <img src="./img/feedback.png" alt="" class="feedback__img" />
+          <img
+            src="./img/feedback.png"
+            alt=""
+            class="feedback__img"
+            data-aos="fade-right"
+            data-aos-delay="100"
+          />
 
-          <blockquote class="feedback__text">
+          <blockquote class="feedback__text" data-aos="fade-left" data-aos-delay="200">
             <p class="feedback__desc">
               Thanks a lot for the prompt service. Really appreciate. Excellence
               taste in Every Bite.Add a joy of best Taste. Foodie Moments.
@@ -158,7 +179,7 @@
         </div>
       </div>
 
-      <div class="download">
+      <div class="download" data-aos="zoom-in" data-aos-duration="700">
         <div class="container">
           <p class="download__title">Download Our Menu</p>
           <a href="./img/burger.png" class="btn" download>DOWNLOAD</a>
@@ -166,9 +187,9 @@
       </div>
     </main>
 
-    <footer class="footer">
+    <footer class="footer" data-aos="fade-up">
       <div class="container">
-        <div class="footer__contacts">
+        <div class="footer__contacts" data-aos="fade-right" data-aos-delay="100">
           <img src="./img/icons/logo.png" alt="Логотип" class="footer__logo" />
           <a
             class="footer__link footer__link-mail"
@@ -179,7 +200,8 @@
             www.fastfood_usa.com</a
           >
         </div>
-        <nav class="footer__nav">
+
+        <nav class="footer__nav" data-aos="fade-up" data-aos-delay="150">
           <ul class="footer__list">
             <li class="footer__list-title footer__menu">
               <a class="footer__title" href="#!">Our menu</a>
@@ -198,6 +220,7 @@
                 <li class="footer__list-item"><a href="#!">Event</a></li>
               </ul>
             </li>
+
             <li class="footer__list-title footer__links">
               <a class="footer__title" href="#!">Useful Links</a>
               <ul class="footer__inner-list">
@@ -208,7 +231,8 @@
             </li>
           </ul>
         </nav>
-        <div class="footer__socials">
+
+        <div class="footer__socials" data-aos="fade-left" data-aos-delay="200">
           <p class="footer__title">Social Handles</p>
           <div class="footer__socials-icons">
             <a class="footer__socials-link" href="#!"
@@ -227,5 +251,18 @@
         </div>
       </div>
     </footer>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 800,
+        offset: 120,
+        once: true,
+      });
+
+      // на всякий случай, чтобы после загрузки картинок пересчитало позиции
+      window.addEventListener("load", () => AOS.refresh());
+    </script>
   </body>
 </html>
